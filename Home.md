@@ -44,25 +44,36 @@
       * List accuracies and log loss
       * Attach the log loss results for validation set.
 
-
-
 ### VGG
 
-6) Now , the features from the models VGG and inceptionv3 were extracted and concatenated to get more features
+ * Now , the features from the models VGG and inceptionv3 were extracted and concatenated to get more features
      This input was given to 2 dense layers with 128 neurons to  get a log_loss of 0.55 and the val_acc was 0.83
+    * TODO: 
+       * Describe procedure and script and get the xception model
+       * Checkin the script for feature extraction using the dataset above. Provide link to script here.
+       * List values of all hyperparameters used
+       * Publish bias-variance-iterations graph on this page
+       * List accuracies and log loss
+       * Attach the log loss results for validation set.
 
-7) Next, we extracted features of xception and inception_v3 models and concatenated both. Then predicted features were sent to a simple classifier containing 120 neurons in output layer.Features were extracted for both original and flipped images which results in two models. Predictions of the two models were averaged and obtained a log_loss of 0.54.
+### Combined
 
-8) To the above models zoomed images were also added and averaged the predictions of three models. Here log_loss was reduced to 0.50. 
+ *  Next, we extracted features of xception and inception_v3 models and concatenated both. Then predicted features were sent to a simple classifier containing 120 neurons in output layer.Features were extracted for both original and flipped images which results in two models. Predictions of the two models were averaged and obtained a log_loss of 0.54.
+    * TODO: Details 
+## Data Augmentation
 
-9) Now , a different approach was to localise the dog and crop them.So , using yolo the dogs were cropped and these were first  sent to the scratch model. it did not perform well it was over-fitting even faster and the val_acc was 0.22
+ *  To the above models zoomed images were also added and averaged the predictions of three models. Here log_loss was reduced to 0.50. 
+    * TODO: Details 
+ * Now , a different approach was to localise the dog and crop them.So , using yolo the dogs were cropped and these were first  sent to the scratch model. it did not perform well it was over-fitting even faster and the val_acc was 0.22
+    * TODO: Details 
+
+## Other ..
 
 10) next approach was to go for pretrained model,the xception was used , where it gave me an val_acc of 0.86
 
 11)---more things--- to try
 
-
-**Insights**
+## Insights
 
 
 ***
