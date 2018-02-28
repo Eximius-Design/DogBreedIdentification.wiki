@@ -69,9 +69,11 @@
 
 ## Other ..
 
-10) next approach was to go for pretrained model,the xception was used , where it gave me an val_acc of 0.86
+ *  next approach was to go for pretrained model,the xception was used , where it gave me an val_acc of 0.86
 
-11)---more things--- to try
+## Object Localisation
+
+  * TODO: Steps and code to execute Yolo.
 
 ## Insights
 
