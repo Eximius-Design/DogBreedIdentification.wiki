@@ -1,19 +1,18 @@
 # Welcome to the DogBreedIdentification wiki!
 
 
-1) Download the kaggle dataset of dog breed.
+ * Download the kaggle dataset of dog breed.
 
-2) Divide the dataset into training,validation,test sets
+ * Divide the dataset into training,validation,test sets
 
-TODO: checkin validation and train datasets as multidimensional arrays. Provide a link here
+     * TODO: checkin validation and train datasets as multidimensional arrays. Provide a link here
 
-3) We have taken top most 5 dog breeds and trained that data using a model from scratch ,we got an accuracy of 30%. Variance is very high then we introduced the drop-out in the model , now the accuracy has increased to 41% but still the variance is high so we used Image data Generator and generated images by flipping, zooming then the accuracy increased to 62%.
-
-TODO: checkin the script used for training & validation that works with data checked in above. Provide a link here
- * List values of all hyperparameters used
- * Publish bias-variance-iterations graph on this page
- * List accuracies and log loss
- * Attach the log loss results for validation set.
+ *  We have taken top most 5 dog breeds and trained that data using a model from scratch ,we got an accuracy of 30%. Variance is very high then we introduced the drop-out in the model , now the accuracy has increased to 41% but still the variance is high so we used Image data Generator and generated images by flipping, zooming then the accuracy increased to 62%.
+   * TODO: checkin the script used for training & validation that works with data checked in above. Provide a link here
+     * List values of all hyperparameters used
+     * Publish bias-variance-iterations graph on this page
+     * List accuracies and log loss
+     * Attach the log loss results for validation set.
 
 4) So the next plan was to use transfer learning,we have extracted the features from inception_v3 model and passed them to our model then the accuracy has jumped to 82%. Next,we have used the same model for all the breeds and got an accuracy of 82%.
 
