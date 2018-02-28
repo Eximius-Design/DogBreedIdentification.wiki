@@ -3,10 +3,9 @@
 ## Data 
 
  * Download the kaggle dataset of dog breed.
+              [kaggle data set](https://www.kaggle.com/c/dog-breed-identification/data)
 
  * Divide the dataset into training,validation,test sets
-
-     * TODO: checkin validation and train datasets as multidimensional arrays. Provide a link here
 
 ## First Model
 
