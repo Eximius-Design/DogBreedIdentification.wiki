@@ -1,5 +1,6 @@
 # Welcome to the DogBreedIdentification wiki!
 
+## Data 
 
  * Download the kaggle dataset of dog breed.
 
@@ -7,26 +8,30 @@
 
      * TODO: checkin validation and train datasets as multidimensional arrays. Provide a link here
 
- *  We have taken top most 5 dog breeds and trained that data using a model from scratch ,we got an accuracy of 30%. Variance is very high then we introduced the drop-out in the model , now the accuracy has increased to 41% but still the variance is high so we used Image data Generator and generated images by flipping, zooming then the accuracy increased to 62%.
+## First Model
+
+ We have taken top most 5 dog breeds and trained that data using a model from scratch ,we got an accuracy of 30%. Variance is very high then we introduced the drop-out in the model , now the accuracy has increased to 41% but still the variance is high so we used Image data Generator and generated images by flipping, zooming then the accuracy increased to 62%.
      * TODO: checkin the script used for training & validation that works with data checked in above. Provide a link here
          * List values of all hyperparameters used
          * Publish bias-variance-iterations graph on this page
          * List accuracies and log loss
          * Attach the log loss results for validation set.
 
- So the next plan was to use transfer learning,we have extracted the features from inception_v3 model and passed them to our model then the accuracy has jumped to 82%. Next,we have used the same model for all the breeds and got an accuracy of 82%.
+## Transfer Learning
 
-TODO: 
- * Describe procedure and script and get the inception_3 model
- * Checkin the script for feature extraction using the dataset above. Provide link to script here.
- * List values of all hyperparameters used
- * Publish bias-variance-iterations graph on this page
- * List accuracies and log loss
- * Attach the log loss results for validation set.
+So the next plan was to use transfer learning,we have extracted the features from inception_v3 model and passed them to our model then the accuracy has jumped to 82%. Next,we have used the same model for all the breeds and got an accuracy of 82%.
+
+    * TODO: 
+      * Describe procedure and script and get the inception_3 model
+      * Checkin the script for feature extraction using the dataset above. Provide link to script here.
+      * List values of all hyperparameters used
+      * Publish bias-variance-iterations graph on this page
+      * List accuracies and log loss
+      * Attach the log loss results for validation set.
 
 
 5) Next, We trained with xception and inception_v3 models separately with a simple classifier at the end and obtained a log_loss of 2.4 and 2.05 respectively
-.
+
 
 6) Now , the features from the models VGG and inceptionv3 were extracted and concatenated to get more features
      This input was given to 2 dense layers with 128 neurons to  get a log_loss of 0.55 and the val_acc was 0.83
