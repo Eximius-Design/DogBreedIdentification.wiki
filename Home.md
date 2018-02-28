@@ -55,9 +55,10 @@
        * List accuracies and log loss
        * Attach the log loss results for validation set.
 
-### Combined
+### Ensemble
 
  *  Next, we extracted features of xception and inception_v3 models and concatenated both. Then predicted features were sent to a simple classifier containing 120 neurons in output layer.Features were extracted for both original and flipped images which results in two models. Predictions of the two models were averaged and obtained a log_loss of 0.54.
+
     * TODO: Details 
 ## Data Augmentation
 
