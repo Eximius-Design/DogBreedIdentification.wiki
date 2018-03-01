@@ -43,12 +43,15 @@
 ### VGG and InceptionV3
 
  * Now , the features from the models VGG and inceptionv3 were extracted and concatenated to get more features
-     This input was given to 2 dense layers with 128 neurons to  get a log_loss of 0.55 and the val_acc was 0.83
+     This input was given to 2 dense layers with 1024,512 neurons to  get a log_loss of 0.55 and the val_acc was 0.81
     * TODO: 
        * For getting VGG and Inceptionv3 features. Refer to this. [vgg_inception_notebook](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/dog_exps-VGG%2Band%2BinceptionV3-Copy1.ipynb)
-       * Checkin the script for feature extraction using the dataset above. Provide link to script here.
        * List values of all hyperparameters used
-       * Publish bias-variance-iterations graph on this page
+       
+
+***
+![acc and loss curves](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/vgg_incep.png)
+***
        * List accuracies and log loss
        * Attach the log loss results for validation set.
 
