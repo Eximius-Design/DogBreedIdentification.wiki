@@ -65,7 +65,7 @@
        * Attach the log loss results for validation set.
 
 ### Ensemble
-![hybrid model](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/hybrid_architecture.png)
+![architecture](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/modelarch.png)
  * This ensemble is a average of four hybrid models.Current LB score of this model is 0.40.
      *  (model1+model2+model3+model4)/4=final predictions
 * code for this model----[code for notebook](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/hybrid_ensemble_lb0.40.ipynb)
