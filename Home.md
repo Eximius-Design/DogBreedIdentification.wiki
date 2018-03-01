@@ -26,7 +26,7 @@
       * Using the above model 95% training accuracy and 79% val acc and 0.1,0.7 losses for training and validation 
         data respectively were achieved.
       * Bias-variance-iterations graphs 
-        (https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/inceptionv3.png)
+        ***[bias and variance graphs](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/inceptionv3.png)***
       *The script for the above model can be found [here](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/inception_v3.ipynb) 
 
 
