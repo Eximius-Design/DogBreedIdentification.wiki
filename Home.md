@@ -64,6 +64,24 @@
 * **model3**- In this model **cropped dog images from yolo** were resized to (300,300) and bottle neck features were extracted from inceptionv3(9k,2048),inception resnet v2(9k,2048),xception(9k,1536) and concatenated to form the input(9k,5632) features to fully connected network(512,512,120).
 * **model4**- In this model **flipped version of cropped dog images from yolo** were resized to (300,300) and bottle neck features were extracted from inceptionv3(9k,2048),inception resnet v2(9k,2048),xception(9k,1536) and concatenated to form the input(9k,5632) features to fully connected network(512,512,120).
 
+learning rate	no. of epochs	batch size	activation function	weight initialization	optimizer	regularization	decay rate	momentum	Pre-processing	no of hidden layers	no of neurons for hidden layer	final validation accuracy	log loss
+0.01	100	100	relu	glorot_uniform	sgd	none	0	0	Divided by255	3	512#512#120	0.85	0.51
+0.01	100	100	elu	glorot_uniform	sgd	none	0	0	Divided by255	3	512#512#120	0.85	0.501
+0.01	150	100	elu	glorot_uniform	sgd	none	0	0	Divided by255	3	512#512#120	0.85	0.52
+0.01	100	50	elu	glorot_uniform	sgd	none	0	0	Divided by255	3	512#512#120	0.84	0.55
+0.01	100	150	elu	glorot_uniform	sgd	none	0	0	Divided by255	3	512#512#120	0.86	0.48
+0.01	100	200	elu	glorot_uniform	sgd	none	0	0	Divided by255	3	512#512#120	0.86	0.48
+0.01	100	300	elu	glorot_uniform	sgd	none	0	0	Divided by255	3	512#512#120	0.86	0.48
+0.01	150	150	elu	glorot_uniform	sgd	none	0	0	Divided by255	3	512#512#120	0.85	0.5
+0.01	150	100	elu	glorot_uniform	sgd	none	0.01	0	Divided by255	3	512#512#120	0.86	0.6
+0.01	150	150	elu	glorot_uniform	sgd	none	0	0.01	Divided by255	3	512#512#120	0.85	0.5
+0.01	100	150	elu	glorot_uniform	sgd	Dropout 0.25	0	0	Divided by255	3	512#512#120	0.86	0.49
+0.01	100	150	elu	glorot_uniform	sgd	l2 reg 0.01	0	0	Divided by255	3	512#512#120	0.84	1
+0.01	150	150	elu	glorot_uniform	sgd	l2 reg 0.01	0	0	Divided by255	3	512#512#120	0.84	1
+0.01	2000	150	elu	glorot_uniform	sgd	l2 reg 0.01	0	0	Divided by255	3	512#512#120	0.84	0.85
+0.01	150	150	elu	glorot_uniform	nadam	none	0	0	Divided by255	3	512#512#120	not working	not working
+
+
     * TODO: 
 ## Data Augmentation
 
