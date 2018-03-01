@@ -78,12 +78,20 @@
 
 ## Object Localisation
 
-  * TODO: Steps and code to execute Yolo.
-  * steps:
+  * Steps and code to execute Yolo.
+  
   *  clone the yad2k repo
   *  Now follow the instructions in the repo to make the keras model.
   *  Now tweak the test_yolo.py file to give the bounding boxes for dogs and then crop(Here i used not person crops        as some dogs will be detected  not as dogs but  different animals.  
   *  the cropped images were saved as folders of different breeds.
+  
+
+***
+![uncropped](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/uncropped.jpg)
+![cropped](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/cropped_using_yolo.jpg)
+
+***
+
 
 ## Insights
 
