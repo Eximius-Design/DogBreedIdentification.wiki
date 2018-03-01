@@ -17,15 +17,17 @@
 
 ### Inception_v3
 
- * So the next plan was to use transfer learning,we have extracted the features from inception_v3 model and passed them to our model then the accuracy has jumped to 82%. Next,we have used the same model for all the breeds and got an accuracy of 82%.
+ * So the next plan was to use transfer learning,we have extracted the features from inception_v3 model and passed them to our model then the accuracy has jumped to 79%. Next,we have used the same model for all the breeds and got an accuracy of 79%.
 
     * TODO: 
       * Describe procedure and script and get the inception_3 model
-      * Checkin the script for feature extraction using the dataset above. Provide link to script here.
-      * List values of all hyperparameters used
-      * Publish bias-variance-iterations graph on this page
-      * List accuracies and log loss
-      * Attach the log loss results for validation set.
+      * We have used relu activations in the two hidden layers for the classifier and softmax on output layer(relu-->relu-->softmax).
+      * 1024-->512-->120 are the neurons configuration in each layer.
+      * Using the above model 95% training accuracy and 79% val acc and 0.1,0.7 losses for training and validation 
+        data respectively were achieved.
+      * Bias-variance-iterations graphs 
+        (https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/inceptionv3.png)
+      *The script for the above model can be found [here](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/inception_v3.ipynb) 
 
 
 ### Xception
