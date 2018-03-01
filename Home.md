@@ -59,6 +59,7 @@
 ![hybrid model](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/hybrid_architecture.png)
  * This ensemble is a average of four hybrid models.Current LB score of this model is 0.40.
      *  (model1+model2+model3+model4)/4=final predictions
+* code for this model----[https://github.com/Eximius-Design/DogBreedIdentification/blob/master/hybrid_ensemble_lb0.40.ipynb](click here to open notebook)
 * **model1**- In this model **original images** were resized to (300,300) and bottle neck features were extracted from inceptionv3(9k,2048),inception resnet v2(9k,2048),xception(9k,1536) and concatenated to form the input(9k,5632) features to fully connected network(512,512,120).
 ![model1](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/model1.png)
 * **model2**- In this model **flipped version of original images** were resized to (300,300) and bottle neck features were extracted from inceptionv3(9k,2048),inception resnet v2(9k,2048),xception(9k,1536) and concatenated to form the input(9k,5632) features to fully connected network(512,512,120).
@@ -68,7 +69,7 @@
 * **model4**- In this model **flipped version of cropped dog images from yolo** were resized to (300,300) and bottle neck features were extracted from inceptionv3(9k,2048),inception resnet v2(9k,2048),xception(9k,1536) and concatenated to form the input(9k,5632) features to fully connected network(512,512,120).
 ![model4](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/model4.png)
 
-    * TODO: 
+
 ## Data Augmentation
 
  *  To the above models zoomed images were also added and averaged the predictions of three models. Here log_loss was reduced to 0.50. 
