@@ -15,6 +15,7 @@
          * Publish bias-variance-iterations graph on this page
          * List accuracies and log loss
          * Attach the log loss results for validation set.
+Refer this [program](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/DogBreed_Scratch.ipynb)
 
 ## Transfer Learning
 
