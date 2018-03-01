@@ -17,7 +17,7 @@
 ![acc and loss curves](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/train_sm1.png)
 ![acc1 and loss curves1](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/val_sm1.png)
 ***
-  * TODO: Describe these graphs
+  * TODO: Describe these graphs and the hyperparameters used for the model that generated these graphs
 
 * Refer this [program](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/DogBreed_Scratch.ipynb) for the scratch model.
 
