@@ -57,7 +57,12 @@
 
 ### Ensemble
 ![hybrid model](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/hybrid_architecture.png)
- *  Next, we extracted features of xception and inception_v3 models and concatenated both. Then predicted features were sent to a simple classifier containing 120 neurons in output layer.Features were extracted for both original and flipped images which results in two models. Predictions of the two models were averaged and obtained a log_loss of 0.54.
+ * This ensemble is a average of four hybrid models.Current LB score of this model is 0.40.
+     *  (model1+model2+model3+model4)/4=final predictions
+* **model1**- In this model **original images** were resized to (300,300) and bottle neck features were extracted from inceptionv3(9k,2048),inception resnet v2(9k,2048),xception(9k,1536) and concatenated to form the input(9k,5632) features to fully connected network(512,512,120).
+* **model2**- In this model **flipped version of original images** were resized to (300,300) and bottle neck features were extracted from inceptionv3(9k,2048),inception resnet v2(9k,2048),xception(9k,1536) and concatenated to form the input(9k,5632) features to fully connected network(512,512,120).
+* **model3**- In this model **cropped dog images from yolo** were resized to (300,300) and bottle neck features were extracted from inceptionv3(9k,2048),inception resnet v2(9k,2048),xception(9k,1536) and concatenated to form the input(9k,5632) features to fully connected network(512,512,120).
+* model4- In this model **flipped version of cropped dog images from yolo** were resized to (300,300) and bottle neck features were extracted from inceptionv3(9k,2048),inception resnet v2(9k,2048),xception(9k,1536) and concatenated to form the input(9k,5632) features to fully connected network(512,512,120).
 
     * TODO: 
 ## Data Augmentation
