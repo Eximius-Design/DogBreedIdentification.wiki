@@ -5,16 +5,18 @@
  * Download the kaggle dataset of dog breed.
               [kaggle data set](https://www.kaggle.com/c/dog-breed-identification/data)
 
- * Divide the dataset into training,validation,test sets
+ * Divide the dataset into training,validation,test sets 
+ "TODO: 1. Checkin dataset and add link here 2. Checkin script that processes kaggle data and creates stratified train and validation sets"
 
 ## First Model
 
  * We have taken top most 5 dog breeds and trained that data using a model from scratch ,we got an accuracy of 30%. Variance is very high then we introduced the drop-out in the model , now the accuracy has increased to 41% but still the variance is high so we used Image data Generator and generated images by flipping, zooming then the accuracy increased to 62%.
-      * TO-DO: check in the script used for training & validation that works with data checked in above. Provide a link here
+     
 ***
 ![acc and loss curves](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/train_sm1.png)
 ![acc1 and loss curves1](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/val_sm1.png)
 ***
+ * TODO: Describe these graphs
 
 * Refer this [program](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/DogBreed_Scratch.ipynb) for the scratch model.
 
