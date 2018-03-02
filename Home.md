@@ -19,7 +19,7 @@
 ***
   * TODO: Describe these graphs and the hyperparameters used for the model that generated these graphs
 
-* Refer this [program](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/DogBreed_Scratch.ipynb) for the scratch model.
+* Refer this [program](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/Dog_Breed_Scratch.ipynb) for the scratch model.
 
 ## Transfer Learning
 
