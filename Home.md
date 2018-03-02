@@ -32,16 +32,15 @@ In our model we have used adam optimizer, 6 convolutional layers,3 max pooling l
         data respectively were achieved.
       * Bias-variance-iterations graphs 
 ***
-![acc and loss curves](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/inceptionv3.png)
+![acc and loss curves](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/inception.png)
 ***
-  * The script for the above model can be found [here](https://github.com/EximiusDesign/DogBreedIdentification/blob/master/programs/inception_v3.ipynb) 
+  * The script for the above model can be found [here](https://github.com/EximiusDesign/DogBreedIdentification/blob/master/programs/Inception.ipynb) 
 
 
 ### Xception
 
  *  Next, We trained with xception model separately with a simple classifier at the end and obtained a log_loss of 0.32 with 0.89 validation accuracy. 0.18 training loss and accuracy of 0.95.
 
-   * TODO:
       * Better results were obtained when image size 300\*300\*3 was used than 224\*224\*3. 
       * In this only one hidden layer was used with 1024 neurons.
       * relu-->softmax
@@ -57,7 +56,7 @@ In our model we have used adam optimizer, 6 convolutional layers,3 max pooling l
 
  * Now , the features from the models VGG and inceptionv3 were extracted and concatenated to get more features
      This input was given to 2 dense layers with 1024,512 neurons to  get a log_loss of 0.55 and the val_acc was 0.81
-    * TODO: 
+
        *  For getting VGG and Inceptionv3 features. Refer to this. [vgg_inception_notebook](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/programs/dog_exps-VGG%2Band%2BinceptionV3-Copy1.ipynb)
        *  We have used relu activations in the two hidden layers for the classifier and softmax on output layer(relu-->relu-->softmax),sgd optimizer with lr=0.001.  
        *  Using the above model 88% training accuracy and 82% val acc and 0.1,0.65 losses for training and validation 
@@ -88,7 +87,7 @@ In our model we have used adam optimizer, 6 convolutional layers,3 max pooling l
 ## Data Augmentation
 
  *  To the above models zoomed images were also added and averaged the predictions of three models. Here log_loss was reduced to 0.50. 
-    * TODO: Code to the above ensemble method and for added zoomed is [here](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/programs/inception_exception.ipynb) 
+    * Code to the above ensemble method and for added zoomed is [here](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/programs/inception_exception.ipynb) 
  * Now , a different approach was to localise the dog and crop them.So , using yolo the dogs were cropped and these were first  sent to the scratch model. it did not perform well it was over-fitting even faster and the val_acc was 0.22
     * TODO: Details 
 
