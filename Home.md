@@ -39,15 +39,19 @@ In our model we have used adam optimizer, 6 convolutional layers,3 max pooling l
 
 ### Xception
 
- *  Next, We trained with xception and inception_v3 models separately with a simple classifier at the end and obtained a log_loss of 2.4 and 2.05 respectively
+ *  Next, We trained with xception model separately with a simple classifier at the end and obtained a log_loss of 0.32 with 0.89 validation accuracy. 0.18 training loss and accuracy of 0.95.
 
-   * TODO: 
-      * Describe procedure and script and get the xception model
-      * Checkin the script for feature extraction using the dataset above. Provide link to script here.
-      * List values of all hyperparameters used
-      * Publish bias-variance-iterations graph on this page
-      * List accuracies and log loss
-      * Attach the log loss results for validation set.
+   * TODO:
+      * Better results were obtained when image size 300\*300\*3 was used than 224\*224\*3. 
+      * In this only one hidden layer was used with 1024 neurons.
+      * relu-->softmax
+      
+      *** 
+       ![accuracy and loss graphs](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/xception.png)
+      ***
+      
+      * Code to the above model can be found [here](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/xceptionpoint35.ipynb)
+      
 
 ### VGG and InceptionV3
 
