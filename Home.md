@@ -2,8 +2,8 @@
 
 ## Data 
 
- * Download the kaggle dataset of dog breed.
-              [kaggle data set](https://www.kaggle.com/c/dog-breed-identification/data)
+ * Download the kaggle dataset of dog breed from
+              [here](https://www.kaggle.com/c/dog-breed-identification/data).
 
  * Divide the dataset into training,validation,test sets 
     * TODO: 1. Checkin dataset and add link here 
@@ -17,7 +17,7 @@
 ![acc and loss curves](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/train_sm1.png)
 ![acc1 and loss curves1](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/val_sm1.png)
 ***
-*As we can see above training accuracy increased as we increased the number of epochs but after a certain point validation accuracy started decreasing and validation loss is noisy which clearly states that out model is over fitting the data.
+* As we can see above training accuracy increased as we increased the number of epochs but after a certain point validation accuracy started decreasing and validation loss is noisy which clearly states that out model is over fitting the data.
 In our model we have used adam optimizer, 6 convolutional layers,3 max pooling layers and a fully connected layer(512,5).
 * Refer this [program](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/Dog_Breed_Scratch.ipynb) for the scratch model.
 
