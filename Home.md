@@ -89,7 +89,8 @@
  *  To the above models zoomed images were also added and averaged the predictions of three models. Here log_loss was reduced to 0.50. 
     * Code to the above ensemble method and for added zoomed is [here](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/programs/inception_exception.ipynb) 
  * Now , a different approach was to localise the dog and crop them.So , using yolo the dogs were cropped and these were first  sent to the scratch model. it did not perform well it was over-fitting even faster and the val_acc was 0.22
-    * TODO: Details 
+ * 4 CONV layers with 16,32,64,128 filters were used and these were fed to a output dense layer.
+  
 
 ## Other ..
 
