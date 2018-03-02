@@ -19,7 +19,7 @@
 ***
 * As we can see above training accuracy increased as we increased the number of epochs but after a certain point validation accuracy started decreasing and validation loss is noisy which clearly states that out model is over fitting the data.
 In our model we have used adam optimizer, 6 convolutional layers,3 max pooling layers and a fully connected layer(512,5).
-* Refer this [program](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/Dog_Breed_Scratch.ipynb) for the scratch model.
+* Refer this [program](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/programs/Dog_Breed_Scratch.ipynb) for the scratch model.
 
 ## Transfer Learning
 
@@ -34,7 +34,7 @@ In our model we have used adam optimizer, 6 convolutional layers,3 max pooling l
 ***
 ![acc and loss curves](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/inceptionv3.png)
 ***
-  * The script for the above model can be found [here](https://github.com/EximiusDesign/DogBreedIdentification/blob/master/inception_v3.ipynb) 
+  * The script for the above model can be found [here](https://github.com/EximiusDesign/DogBreedIdentification/blob/master/programs/inception_v3.ipynb) 
 
 
 ### Xception
@@ -50,7 +50,7 @@ In our model we have used adam optimizer, 6 convolutional layers,3 max pooling l
        ![accuracy and loss graphs](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/xception.png)
       ***
       
-      * Code to the above model can be found [here](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/xceptionpoint35.ipynb)
+      * Code to the above model can be found [here](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/programs/xceptionpoint35.ipynb)
       
 
 ### VGG and InceptionV3
@@ -58,7 +58,7 @@ In our model we have used adam optimizer, 6 convolutional layers,3 max pooling l
  * Now , the features from the models VGG and inceptionv3 were extracted and concatenated to get more features
      This input was given to 2 dense layers with 1024,512 neurons to  get a log_loss of 0.55 and the val_acc was 0.81
     * TODO: 
-       *  For getting VGG and Inceptionv3 features. Refer to this. [vgg_inception_notebook](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/dog_exps-VGG%2Band%2BinceptionV3-Copy1.ipynb)
+       *  For getting VGG and Inceptionv3 features. Refer to this. [vgg_inception_notebook](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/programs/dog_exps-VGG%2Band%2BinceptionV3-Copy1.ipynb)
        *  We have used relu activations in the two hidden layers for the classifier and softmax on output layer(relu-->relu-->softmax),sgd optimizer with lr=0.001.  
        *  Using the above model 88% training accuracy and 82% val acc and 0.1,0.65 losses for training and validation 
         data respectively were achieved.(over-fitting can be observed at epoch 60 in the graph)
@@ -74,7 +74,7 @@ In our model we have used adam optimizer, 6 convolutional layers,3 max pooling l
 ![architecture](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/modelarch.png)
  * This ensemble is a average of four hybrid models.Current LB score of this model is 0.40.
      *  (model1+model2+model3+model4)/4=final predictions
-* code for this model----[code for notebook](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/hybrid_ensemble_lb0.40.ipynb)
+* code for this model----[code for notebook](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/programs/hybrid_ensemble_lb0.40.ipynb)
 * **model1**- In this model **original images** were resized to (300,300) and bottle neck features were extracted from inceptionv3(9k,2048),inception resnet v2(9k,2048),xception(9k,1536) and concatenated to form the input(9k,5632) features to fully connected network(512,512,120).
 ![model1](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/model1.png)
 * **model2**- In this model **flipped version of original images** were resized to (300,300) and bottle neck features were extracted from inceptionv3(9k,2048),inception resnet v2(9k,2048),xception(9k,1536) and concatenated to form the input(9k,5632) features to fully connected network(512,512,120).
@@ -88,7 +88,7 @@ In our model we have used adam optimizer, 6 convolutional layers,3 max pooling l
 ## Data Augmentation
 
  *  To the above models zoomed images were also added and averaged the predictions of three models. Here log_loss was reduced to 0.50. 
-    * TODO: Code to the above ensemble method and for added zoomed is [here](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/inception_exception.ipynb) 
+    * TODO: Code to the above ensemble method and for added zoomed is [here](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/programs/inception_exception.ipynb) 
  * Now , a different approach was to localise the dog and crop them.So , using yolo the dogs were cropped and these were first  sent to the scratch model. it did not perform well it was over-fitting even faster and the val_acc was 0.22
     * TODO: Details 
 
@@ -102,7 +102,7 @@ In our model we have used adam optimizer, 6 convolutional layers,3 max pooling l
   
   *  clone the yad2k repo [link to repo](https://github.com/allanzelener/YAD2K.git)``
   *  Now follow the instructions in the repo to make the keras model.
-  *  Now tweak the test_yolo.py file to give the bounding boxes for dogs and then crop(Here i used not person crops        as some dogs will be detected  not as dogs but  different animals.  [tweaked yolo.py](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/test_yolo.py)
+  *  Now tweak the test_yolo.py file to give the bounding boxes for dogs and then crop(Here i used not person crops        as some dogs will be detected  not as dogs but  different animals.  [tweaked yolo.py](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/programs/test_yolo.py)
   *  the cropped images were saved as folders of different breeds.
   
 
