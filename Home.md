@@ -96,9 +96,9 @@
 
   * Steps and code to execute Yolo.
   
-  *  clone the yad2k repo
+  *  clone the yad2k repo [link to repo](https://github.com/allanzelener/YAD2K.git)``
   *  Now follow the instructions in the repo to make the keras model.
-  *  Now tweak the test_yolo.py file to give the bounding boxes for dogs and then crop(Here i used not person crops        as some dogs will be detected  not as dogs but  different animals.  
+  *  Now tweak the test_yolo.py file to give the bounding boxes for dogs and then crop(Here i used not person crops        as some dogs will be detected  not as dogs but  different animals.  [tweaked yolo.py](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/test_yolo.py)
   *  the cropped images were saved as folders of different breeds.
   
 
