@@ -11,14 +11,14 @@
 
 ## First Model
 
- * We have taken top most 5 dog breeds and trained that data using a model from scratch ,we got an accuracy of 30%. Variance is very high then we introduced the drop-out in the model , now the accuracy has increased to 41% but still the variance is high so we used Image data Generator and generated images by flipping, zooming then the accuracy increased to 62%.
+ * We have taken top most 5 dog breeds and trained that data using a model from scratch ,we got an accuracy of 30%. Variance is very high then we introduced the drop-out in the model , now the accuracy has increased to 41% but still the variance is high so we used Image data Generator and generated images by flipping, zooming then the accuracy increased to 72%.
      
 ***
 ![acc and loss curves](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/train_sm1.png)
 ![acc1 and loss curves1](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/val_sm1.png)
 ***
-  * TODO: Describe these graphs and the hyperparameters used for the model that generated these graphs
-
+*As we can see above training accuracy increased as we increased the number of epochs but after a certain point validation accuracy started decreasing and validation loss is noisy which clearly states that out model is over fitting the data.
+In our model we have used adam optimizer, 6 convolutional layers,3 max pooling layers and a fully connected layer(512,5).
 * Refer this [program](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/Dog_Breed_Scratch.ipynb) for the scratch model.
 
 ## Transfer Learning
