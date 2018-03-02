@@ -33,8 +33,7 @@ In our model we have used adam optimizer, 6 convolutional layers,3 max pooling l
 ***
 ![acc and loss curves](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/inception.png)
 ***
-  * The script for the above model can be found [here](https://github.com/EximiusDesign/DogBreedIdentification/blob/master/programs/Inception.ipynb) 
-
+  * The script for the above model can be found [here](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/programs/Inception.ipynb).
 
 ### Xception
 
