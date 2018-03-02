@@ -57,9 +57,9 @@
  * Now , the features from the models VGG and inceptionv3 were extracted and concatenated to get more features
      This input was given to 2 dense layers with 1024,512 neurons to  get a log_loss of 0.55 and the val_acc was 0.81
 
-       *  For getting VGG and Inceptionv3 features. Refer to this. [vgg_inception_notebook](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/programs/dog_exps-VGG%2Band%2BinceptionV3-Copy1.ipynb)
-       *  We have used relu activations in the two hidden layers for the classifier and softmax on output layer(relu-->relu-->softmax),sgd optimizer with lr=0.001.  
-       *  Using the above model 88% training accuracy and 82% val acc and 0.1,0.65 losses for training and validation 
+ *  For getting VGG and Inceptionv3 features. Refer to this. [vgg_inception_notebook](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/programs/dog_exps-VGG%2Band%2BinceptionV3-Copy1.ipynb)
+ *  We have used relu activations in the two hidden layers for the classifier and softmax on output layer(relu-->relu-->softmax),sgd optimizer with lr=0.001.  
+ *  Using the above model 88% training accuracy and 82% val acc and 0.1,0.65 losses for training and validation 
         data respectively were achieved.(over-fitting can be observed at epoch 60 in the graph)
        
 
