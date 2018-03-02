@@ -24,11 +24,13 @@ In our model we have used adam optimizer, 6 convolutional layers,3 max pooling l
 
 ### Inception_v3
 
- * So the next plan was to use transfer learning,we have extracted the features from inception_v3 model and passed them to our model then the accuracy has jumped to 79%. Next,we have used the same model for all the breeds and got an accuracy of 79%.
-      * We have used relu activations in the two hidden layers for the classifier and softmax on output layer(relu-->relu-->softmax).
-      * 1024-->512-->120 are the neurons configuration in each layer.
-      * Using the above model 95% training accuracy and 79% val acc and 0.1,0.7 losses for training and validation 
+ * So the next plan was to use transfer learning,we have extracted the features from inception_v3 model and passed them to our model then the accuracy has jumped to 89%.
+      * Images of size 300\*300\*3 were used 
+      * We have used relu activations in the hidden layers for the classifier and softmax on output layer(relu-->softmax).
+      * 1024-->120 are the neurons configuration in each layer.
+      * Using the above model 98% training accuracy and 89% val acc and 0.08,0.30 losses for training and validation 
         data respectively were achieved.
+      * For the same configuration with the image size of 224\*224\*3, 77% validation accuracy was achieved.
       * Bias-variance-iterations graphs 
 ***
 ![acc and loss curves](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/inception.png)
