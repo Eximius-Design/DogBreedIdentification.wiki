@@ -6,8 +6,7 @@
               [here](https://www.kaggle.com/c/dog-breed-identification/data).
 
  * Divide the dataset into training,validation,test sets 
-    * TODO: 1. Checkin dataset and add link here 
-    * TODO: 2. Checkin script that processes kaggle data and creates stratified train and validation sets
+    * Script that processes kaggle data and creates stratified train and validation sets is [here](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/programs/stratified_train_validation%20.ipynb).
 
 ## First Model
 
