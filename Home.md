@@ -73,7 +73,7 @@
 ![architecture](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/modelarch.png)
  * This ensemble is a average of two hybrid models.Current LB score of this model is **0.17**.
      *  [model1+model2]/2=final predictions
-you can find code [here]([https://github.com/Eximius-Design/DogBreedIdentification/blob/master/programs/twomodels.ipynb])
+you can find code [here](DogBreedIdentification/programs/twomodels.ipynb)
 * **model1**- In this model **original images** were resized to (400,400) and features were extracted from inceptionv3(9k,2048),inception resnet v2(9k,2048),xception(9k,1536) and concatenated to form the input(9k,5632) features to fully connected network(2048,120).
 
 ![model1](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/model1.png)
