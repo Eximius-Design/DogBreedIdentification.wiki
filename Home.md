@@ -108,6 +108,10 @@ you can find code[ here](https://github.com/Eximius-Design/DogBreedIdentificatio
 ![cropped](https://github.com/Eximius-Design/DogBreedIdentification/blob/master/images/cropped_using_yolo.jpg)
 
 ***
+### Using Stanford data set
+you can download stanford dogs data set from [here](http://vision.stanford.edu/aditya86/ImageNetDogs/main.html)
+*when we used this dataset we kept 18000 samples for training and 2000 for testing and applied a ensemble model which gave us a log loss of 0.06 on kaggle test set.
+ 
 
 
 ## Insights
